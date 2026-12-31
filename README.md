@@ -1,6 +1,6 @@
 # B站视频排行榜
 
-更新时间: 2026-12-31 04:01:30
+更新时间: 2026-12-31 19:09:35
 
 ## 全站排行榜
 
@@ -8,26 +8,26 @@
 
 |   排名 | 缩略图                                                                                  | 标题                                                                                      | UP主        | 播放量    | 弹幕数   | 发布时间       |
 |-----:|:-------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------------|:-----------|:-------|:------|:-----------|
-|    1 | ![缩略图](http://i2.hdslb.com/bfs/archive/e537aa210584c7464391ed4e6406ea96d2ebabf4.jpg) | [Молчание](https://www.bilibili.com/video/BV16J1fzYEg1)                                 | 没劲做饭       | 305.7万 | 1,606 | 2026-12-28 |
-|    2 | ![缩略图](http://i1.hdslb.com/bfs/archive/018517a2e71de4efcfa6a798e4ce56b23ecb2d22.jpg) | [《原神》安娜丝塔夏 动画MV -「雪落」](https://www.bilibili.com/video/BV1QE1ZzLEP7)                     | 原神         | 255.6万 | 1.5万  | 2026-12-29 |
-|    3 | ![缩略图](http://i1.hdslb.com/bfs/archive/ec9087e314b52121443dfc3b7501b2597a2ad704.jpg) | [复联5这么拍！影院炸了我都夸它响！](https://www.bilibili.com/video/BV1qo2LzGE4X)                        | 特效小哥studio | 590.6万 | 6,222 | 2026-12-27 |
-|    4 | ![缩略图](http://i1.hdslb.com/bfs/archive/676507a405edfba632e0d5ee691c52e4158bd6f9.jpg) | [舌尖上的中庭【绯铃角魔篇】【AI全民制作人】](https://www.bilibili.com/video/BV1Xt2PzYEwc)                   | Xavier_白昼  | 209.2万 | 1,417 | 2026-12-29 |
-|    5 | ![缩略图](http://i0.hdslb.com/bfs/archive/daba9c65e5e31c81048d9698cab0a9acb6b948d8.jpg) | [羊村第六季（1）](https://www.bilibili.com/video/BV1Fr2rzJEni)                                 | 小潮院长       | 151.4万 | 2.7万  | 2026-12-30 |
-|    6 | ![缩略图](http://i1.hdslb.com/bfs/archive/5d3aa092346a039f77bc5fc0f88ff9956101cff0.jpg) | [《医闹失败》](https://www.bilibili.com/video/BV1Fs2WzTEqC)                                   | 伤心欲茄222    | 373.2万 | 2,104 | 2026-12-28 |
-|    7 | ![缩略图](http://i1.hdslb.com/bfs/archive/12fdf8a6499d6d12504aa0609cabb49eab56a5bd.jpg) | [灭霸，你无法回去，也没人会再叫你扎啤](https://www.bilibili.com/video/BV1Hh2EzoEXM)                       | ReeUsage   | 159.3万 | 3,749 | 2026-12-27 |
-|    8 | ![缩略图](http://i2.hdslb.com/bfs/archive/2cfd00d4b9e7bd8626cbe81f1a50284b487fe228.jpg) | [不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚](https://www.bilibili.com/video/BV1gE1ZzLE8B)            | 六神磊磊       | 211.7万 | 6,568 | 2026-12-28 |
-|    9 | ![缩略图](http://i0.hdslb.com/bfs/archive/67baba028d30b5b1191706d47ac5a102aee6d736.jpg) | [利维坦：一场跨越十四年的深海重逢](https://www.bilibili.com/video/BV1vr25zeEBR)                         | -小大象-      | 363.2万 | 1,368 | 2026-12-27 |
-|   10 | ![缩略图](http://i1.hdslb.com/bfs/archive/6e047905f1d051332830ae18f1a954b0ed081d6b.jpg) | [2026,你会如何描述这一年？](https://www.bilibili.com/video/BV1cv1ZzeER8)                          | 百万剪辑狮      | 92.7万  | 3,551 | 2026-12-29 |
-|   11 | ![缩略图](http://i1.hdslb.com/bfs/archive/e7f3e6c7832bc0d6f582e208b4c5438fc63d7ef4.jpg) | [我把千问大小姐做到了MC里](https://www.bilibili.com/video/BV1GV1ZzUEDn)                            | 老丹Daniel   | 307.6万 | 2,154 | 2026-12-28 |
-|   12 | ![缩略图](http://i2.hdslb.com/bfs/archive/c271ab310bf9109bce68c0ab23410d0c2e25fb3f.jpg) | [在你首页上躺一会](https://www.bilibili.com/video/BV1Yw22znEgh)                                 | 逗比的雀巢      | 117.6万 | 3,826 | 2026-12-30 |
-|   13 | ![缩略图](http://i1.hdslb.com/bfs/archive/44791e2500077526d71fd521274cace34b3df489.jpg) | [《绝区零》卡芙卡角色展示 ｜ 蛛丝码迹](https://www.bilibili.com/video/BV15gSjz5Eh5)                      | 绝区零        | 170.1万 | 4,311 | 2026-12-28 |
-|   14 | ![缩略图](http://i2.hdslb.com/bfs/archive/cecdc7b5b99ad9a759cb4d7a45f10f6a1cee5d73.jpg) | [贝利亚奥特曼：第一集](https://www.bilibili.com/video/BV1ct25z5Eo2)                               | ZK旅丘       | 310.2万 | 3,513 | 2026-12-27 |
-|   15 | ![缩略图](http://i1.hdslb.com/bfs/archive/21cbfa33ef6078e9ca5c677dceec563794a02509.jpg) | [【苏星河】一个国产软件里，究竟塞了多少功能？](https://www.bilibili.com/video/BV1b42FzmEsU)                   | 苏星河牛通      | 132.6万 | 6,128 | 2026-12-28 |
-|   16 | ![缩略图](http://i2.hdslb.com/bfs/archive/c58ec3b1c30eb06f4c72247eee8ad6b27f3bac07.jpg) | [童年国漫大乱斗【年度动画巡礼】](https://www.bilibili.com/video/BV1Es1fzcEb7)                          | AI小王子Jay   | 91.9万  | 3,688 | 2026-12-28 |
-|   17 | ![缩略图](http://i1.hdslb.com/bfs/archive/4e3ef8e3485f87dc048d7960fb5af97c7154d50d.jpg) | [普通人防呆指南](https://www.bilibili.com/video/BV13RSjz5EmB)                                  | 波比-新派观察    | 323.0万 | 2,453 | 2026-12-26 |
-|   18 | ![缩略图](http://i0.hdslb.com/bfs/archive/3458cb9a3b5cc240d23c24fae0aeb07e1edff089.jpg) | [她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】](https://www.bilibili.com/video/BV1JU2wz3Exb) | 卡曼来福       | 158.3万 | 1,898 | 2026-12-29 |
-|   19 | ![缩略图](http://i0.hdslb.com/bfs/archive/22eb66b05119c221641aae2d74796817305e8912.jpg) | [地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长](https://www.bilibili.com/video/BV1AQ2MzYESY)          | 瞎通不设计了     | 184.7万 | 2,021 | 2026-12-29 |
-|   20 | ![缩略图](http://i0.hdslb.com/bfs/archive/abe82e740099a0378e55a840c295311cbce49efa.jpg) | [隋坡的年度top10？！](https://www.bilibili.com/video/BV1eT2EzVEDT)                             | 特厨隋坡       | 96.5万  | 786   | 2026-12-28 |
+|    1 | ![缩略图](http://i2.hdslb.com/bfs/archive/e537aa210584c7464391ed4e6406ea96d2ebabf4.jpg) | [Молчание](https://www.bilibili.com/video/BV16J1fzYEg1)                                 | 没劲做饭       | 389.9万 | 1,938 | 2026-12-28 |
+|    2 | ![缩略图](http://i1.hdslb.com/bfs/archive/018517a2e71de4efcfa6a798e4ce56b23ecb2d22.jpg) | [《原神》安娜丝塔夏 动画MV -「雪落」](https://www.bilibili.com/video/BV1QE1ZzLEP7)                     | 原神         | 281.2万 | 1.7万  | 2026-12-29 |
+|    3 | ![缩略图](http://i1.hdslb.com/bfs/archive/676507a405edfba632e0d5ee691c52e4158bd6f9.jpg) | [舌尖上的中庭【绯铃角魔篇】【AI MV】](https://www.bilibili.com/video/BV1Xt2PzYEwc)                     | Xavier_白昼  | 261.6万 | 1,608 | 2026-12-29 |
+|    4 | ![缩略图](http://i2.hdslb.com/bfs/archive/c271ab310bf9109bce68c0ab23410d0c2e25fb3f.jpg) | [在你首页上躺一会](https://www.bilibili.com/video/BV1Yw22znEgh)                                 | 逗比的雀巢      | 371.7万 | 6,022 | 2026-12-30 |
+|    5 | ![缩略图](http://i0.hdslb.com/bfs/archive/daba9c65e5e31c81048d9698cab0a9acb6b948d8.jpg) | [羊村第六季（1）](https://www.bilibili.com/video/BV1Fr2rzJEni)                                 | 小潮院长       | 310.6万 | 3.6万  | 2026-12-30 |
+|    6 | ![缩略图](http://i2.hdslb.com/bfs/archive/2cfd00d4b9e7bd8626cbe81f1a50284b487fe228.jpg) | [不会有更强的阵容了！唐诗宋词大决战，李白苏轼李清照开麦硬刚](https://www.bilibili.com/video/BV1gE1ZzLE8B)            | 六神磊磊       | 295.7万 | 8,686 | 2026-12-28 |
+|    7 | ![缩略图](http://i1.hdslb.com/bfs/archive/6e047905f1d051332830ae18f1a954b0ed081d6b.jpg) | [2026,你会如何描述这一年？](https://www.bilibili.com/video/BV1cv1ZzeER8)                          | 百万剪辑狮      | 120.8万 | 4,963 | 2026-12-29 |
+|    8 | ![缩略图](http://i0.hdslb.com/bfs/archive/3458cb9a3b5cc240d23c24fae0aeb07e1edff089.jpg) | [她每一次突破极限，都是我在突破劳动法《主角光环制造局》【可灵AI动画百万挑战赛】](https://www.bilibili.com/video/BV1JU2wz3Exb) | 卡曼来福       | 248.3万 | 3,506 | 2026-12-29 |
+|    9 | ![缩略图](http://i1.hdslb.com/bfs/archive/b0d188e11f9eb782a0374af81ec55c178ee77fe1.jpg) | [《绝区零》世界观PV ｜ 旧都重建计划](https://www.bilibili.com/video/BV14u2kzFEwL)                      | 绝区零        | 222.1万 | 3,657 | 2026-12-30 |
+|   10 | ![缩略图](http://i2.hdslb.com/bfs/archive/b168bbaf3c1a91949a28caa9f542e301533e2208.jpg) | [细品一下最近的评论区，完全绷不住](https://www.bilibili.com/video/BV14U2kzYEmc)                         | 郭庆梓律师      | 298.5万 | 1,518 | 2026-12-30 |
+|   11 | ![缩略图](http://i0.hdslb.com/bfs/archive/67baba028d30b5b1191706d47ac5a102aee6d736.jpg) | [利维坦：一场跨越十四年的深海重逢](https://www.bilibili.com/video/BV1vr25zeEBR)                         | -小大象-      | 436.5万 | 1,708 | 2026-12-27 |
+|   12 | ![缩略图](http://i1.hdslb.com/bfs/archive/5d3aa092346a039f77bc5fc0f88ff9956101cff0.jpg) | [《医闹失败》](https://www.bilibili.com/video/BV1Fs2WzTEqC)                                   | 伤心欲茄222    | 448.2万 | 2,262 | 2026-12-28 |
+|   13 | ![缩略图](http://i0.hdslb.com/bfs/archive/22eb66b05119c221641aae2d74796817305e8912.jpg) | [地图上显示倒闭的希望小学，还有24个学生和一个“不靠谱”的校长](https://www.bilibili.com/video/BV1AQ2MzYESY)          | 瞎通不设计了     | 205.0万 | 2,349 | 2026-12-29 |
+|   14 | ![缩略图](http://i1.hdslb.com/bfs/archive/ec9087e314b52121443dfc3b7501b2597a2ad704.jpg) | [复联5这么拍！影院炸了我都夸它响！](https://www.bilibili.com/video/BV1qo2LzGE4X)                        | 特效小哥studio | 650.0万 | 6,752 | 2026-12-27 |
+|   15 | ![缩略图](http://i2.hdslb.com/bfs/archive/ccda59c2e25a00daccc5721c7745c7ac70661854.jpg) | [在这个小镇上，每个人都必须串康神](https://www.bilibili.com/video/BV1q22uzRE6V)                         | 银色波奇酱      | 242.6万 | 2,202 | 2026-12-29 |
+|   16 | ![缩略图](http://i1.hdslb.com/bfs/archive/12fdf8a6499d6d12504aa0609cabb49eab56a5bd.jpg) | [灭霸，你无法回去，也没人会再叫你扎啤](https://www.bilibili.com/video/BV1Hh2EzoEXM)                       | ReeUsage   | 186.3万 | 4,128 | 2026-12-27 |
+|   17 | ![缩略图](http://i2.hdslb.com/bfs/archive/3c7728a21bcd5ef795200399c191e6a3ea346d95.jpg) | [📞当我跟我妈打电话，室友在旁边疯狂捣乱📞](https://www.bilibili.com/video/BV1sT26zXErC)                     | 小仙童大王      | 321.7万 | 413   | 2026-12-30 |
+|   18 | ![缩略图](http://i2.hdslb.com/bfs/archive/c58ec3b1c30eb06f4c72247eee8ad6b27f3bac07.jpg) | [童年国漫大乱斗【年度动画巡礼】](https://www.bilibili.com/video/BV1Es1fzcEb7)                          | AI小王子Jay   | 102.1万 | 4,073 | 2026-12-28 |
+|   19 | ![缩略图](http://i2.hdslb.com/bfs/archive/72e8aebb80aa618b2e5978bf9393d15f148e4d64.jpg) | [什么是feel](https://www.bilibili.com/video/BV1ZP2uzWE3C)                                  | 大火花陌       | 233.6万 | 864   | 2026-12-29 |
+|   20 | ![缩略图](http://i1.hdslb.com/bfs/archive/21cbfa33ef6078e9ca5c677dceec563794a02509.jpg) | [【苏星河】一个国产软件里，究竟塞了多少功能？](https://www.bilibili.com/video/BV1b42FzmEsU)                   | 苏星河牛通      | 148.5万 | 6,586 | 2026-12-28 |
 
 ## 原创排行榜
 
@@ -35,9 +35,9 @@
 
 |   排名 | 缩略图                                                                                  | 标题                                                                                        | UP主         | 播放量     | 弹幕数   | 发布时间       |
 |-----:|:-------------------------------------------------------------------------------------|:------------------------------------------------------------------------------------------|:------------|:--------|:------|:-----------|
-|    1 | ![缩略图](http://i0.hdslb.com/bfs/archive/86d549aefffed622ed4edeb99896489308abfeb8.jpg) | [特厨探店 ｜听说济南本地人只排这里的队？！](https://www.bilibili.com/video/BV1ykjtzLEub)                      | 特厨隋坡        | 547.5万  | 4,074 | 2025-05-25 |
+|    1 | ![缩略图](http://i0.hdslb.com/bfs/archive/86d549aefffed622ed4edeb99896489308abfeb8.jpg) | [特厨探店 ｜听说济南本地人只排这里的队？！](https://www.bilibili.com/video/BV1ykjtzLEub)                      | 特厨隋坡        | 547.6万  | 4,074 | 2025-05-25 |
 |    2 | ![缩略图](http://i1.hdslb.com/bfs/archive/d59d9f487211c206733a4ec0ccc115306190db7a.jpg) | [扭曲的身躯散发着耀眼的光！青岛报纸哥-孙大帅！](https://www.bilibili.com/video/BV1CdjnzWEs9)                    | 瞎通不设计了      | 630.0万  | 1.0万  | 2025-05-24 |
-|    3 | ![缩略图](http://i0.hdslb.com/bfs/archive/8d4ea3251893291530ee3f95f77a8cbac8fd109b.jpg) | [SEVENTEEN 'THUNDER' Official MV](https://www.bilibili.com/video/BV1q8ExzYEs6)            | SEVENTEEN   | 457.5万  | 6.5万  | 2025-05-26 |
+|    3 | ![缩略图](http://i0.hdslb.com/bfs/archive/8d4ea3251893291530ee3f95f77a8cbac8fd109b.jpg) | [SEVENTEEN 'THUNDER' Official MV](https://www.bilibili.com/video/BV1q8ExzYEs6)            | SEVENTEEN   | 457.6万  | 6.5万  | 2025-05-26 |
 |    4 | ![缩略图](http://i1.hdslb.com/bfs/archive/ddbbd63e6a53086177dcf23bed14a5d9860f2374.jpg) | [喜欢看鸭子吃浮漂的朋友这个视频让你看个够](https://www.bilibili.com/video/BV125jmzKEBm)                       | 山野农夫瑙叔      | 642.7万  | 1.0万  | 2025-05-26 |
 |    5 | ![缩略图](http://i1.hdslb.com/bfs/archive/98c2c6a4481c58fb487f64d5639a8a21202df62b.jpg) | [红狼：被黑暗笼罩过的人，总想着给世界添一束光](https://www.bilibili.com/video/BV1Yqj1zkECP)                     | 高司令-速凌电竞    | 1151.3万 | 3.9万  | 2025-05-26 |
 |    6 | ![缩略图](http://i2.hdslb.com/bfs/archive/027e596b11268dd4b9ee04cb6fcf0b30928a9ed7.jpg) | [谁能给墨索里尼刨坟？【神奇组织31】](https://www.bilibili.com/video/BV1WAjUzYEHh)                         | 小约翰可汗       | 562.0万  | 2.4万  | 2025-05-27 |
@@ -45,9 +45,9 @@
 |    8 | ![缩略图](http://i1.hdslb.com/bfs/archive/de0694504831acd1f8a7afa76f6bdace6c2069db.jpg) | [手搓20米体感机械拳！朋友想跟我比拳击，给他亿点小惊喜！](https://www.bilibili.com/video/BV1gvj8zfErp)               | 剑客范十三       | 929.0万  | 3,056 | 2025-05-25 |
 |    9 | ![缩略图](http://i1.hdslb.com/bfs/archive/ca91f2a84c093ba3c2bb81944058c1b990b5378c.jpg) | [拼凑的梦要醒了](https://www.bilibili.com/video/BV1p3j8zLEFE)                                    | 樱庭芥子        | 405.7万  | 3.9万  | 2025-05-24 |
 |   10 | ![缩略图](http://i2.hdslb.com/bfs/archive/7ed6f21815e5e00e5ac3dbedd97d75699caa31dc.jpg) | [突袭！毕业5年的up主还记得多少专业知识？！](https://www.bilibili.com/video/BV1kaJBzCE6i)                     | 老番茄         | 822.8万  | 2.8万  | 2025-05-24 |
-|   11 | ![缩略图](http://i0.hdslb.com/bfs/archive/cc57dbd349e4f9f14c4bae8933c3f746502817b5.jpg) | [【MrBeast首发】50万美元挑战内马尔和库里！](https://www.bilibili.com/video/BV1asjNzbESL)                  | 野兽先生MrBeast | 702.3万  | 1.2万  | 2025-05-25 |
-|   12 | ![缩略图](http://i2.hdslb.com/bfs/archive/1ec6c95ee009e34af570adc537b097e2299d4c40.jpg) | [赞美JOJO！一场跨越百年的奇妙冒险！《JOJO的奇妙冒险》观后感漫谈【第九放映室】](https://www.bilibili.com/video/BV1ebjuzGEZh) | 瓶子君152      | 269.1万  | 6,288 | 2025-05-25 |
-|   13 | ![缩略图](http://i0.hdslb.com/bfs/archive/db0417bf5652be389827ca93f4f07484c5c9a2ae.jpg) | [这么多年过的一般只能说明我是假千金，有人把我的生活换走了](https://www.bilibili.com/video/BV1LTjgzjEgR)               | 七颗猩猩QKXX    | 984.4万  | 1,557 | 2025-05-25 |
+|   11 | ![缩略图](http://i0.hdslb.com/bfs/archive/cc57dbd349e4f9f14c4bae8933c3f746502817b5.jpg) | [【MrBeast首发】50万美元挑战内马尔和库里！](https://www.bilibili.com/video/BV1asjNzbESL)                  | 野兽先生MrBeast | 702.4万  | 1.2万  | 2025-05-25 |
+|   12 | ![缩略图](http://i2.hdslb.com/bfs/archive/1ec6c95ee009e34af570adc537b097e2299d4c40.jpg) | [赞美JOJO！一场跨越百年的奇妙冒险！《JOJO的奇妙冒险》观后感漫谈【第九放映室】](https://www.bilibili.com/video/BV1ebjuzGEZh) | 瓶子君152      | 269.1万  | 6,289 | 2025-05-25 |
+|   13 | ![缩略图](http://i0.hdslb.com/bfs/archive/db0417bf5652be389827ca93f4f07484c5c9a2ae.jpg) | [这么多年过的一般只能说明我是假千金，有人把我的生活换走了](https://www.bilibili.com/video/BV1LTjgzjEgR)               | 七颗猩猩QKXX    | 984.5万  | 1,557 | 2025-05-25 |
 |   14 | ![缩略图](http://i2.hdslb.com/bfs/archive/e3e0be3f11d5a1c92052d815409b468dd9b706e3.jpg) | [终极博弈！6个UP主互相忽悠对方砸钱?【谁是猜价王】](https://www.bilibili.com/video/BV1tCj3z6EdJ)                 | -LKs-       | 295.3万  | 2.6万  | 2025-05-26 |
 |   15 | ![缩略图](http://i1.hdslb.com/bfs/archive/1176f1332312c777a83fda6604c28da833b18fca.jpg) | [【不要搜视频版】女生刷不到！男生吓一跳！](https://www.bilibili.com/video/BV1YkjszUEes)                       | 机智的呆狗       | 2192.2万 | 1,442 | 2025-05-24 |
 |   16 | ![缩略图](http://i1.hdslb.com/bfs/archive/fb742e3f82dfec8786fd4d08d7471c0c055cb1d4.jpg) | [穿越回十年前？](https://www.bilibili.com/video/BV1HGjnzXEY2)                                    | 小杨Johnson   | 251.2万  | 5,656 | 2025-05-25 |
@@ -62,10 +62,10 @@
 
 |   排名 | 缩略图                                                                                  | 标题                                                                                | UP主         | 播放量     | 弹幕数   | 发布时间       |
 |-----:|:-------------------------------------------------------------------------------------|:----------------------------------------------------------------------------------|:------------|:--------|:------|:-----------|
-|    1 | ![缩略图](http://i2.hdslb.com/bfs/archive/bd88ddaef2e676a386be293c12de0b9becab9f82.jpg) | [现代修仙，没钱纯靠自律【自律狠人】【第一季超长电影版】](https://www.bilibili.com/video/BV1B8ZJYTEPg)        | 圆桌动漫        | 941.9万  | 4,558 | 2025-03-31 |
+|    1 | ![缩略图](http://i2.hdslb.com/bfs/archive/bd88ddaef2e676a386be293c12de0b9becab9f82.jpg) | [现代修仙，没钱纯靠自律【自律狠人】【第一季超长电影版】](https://www.bilibili.com/video/BV1B8ZJYTEPg)        | 圆桌动漫        | 941.9万  | 4,559 | 2025-03-31 |
 |    2 | ![缩略图](http://i1.hdslb.com/bfs/archive/0a30707c2ebcfb6bb1d2f8be1f7519440f2316c2.jpg) | [【大鸣王潮1566】死告者](https://www.bilibili.com/video/BV1UbZ8YmEP8)                      | 寞桀緣才        | 170.3万  | 9,087 | 2025-04-01 |
-|    3 | ![缩略图](http://i0.hdslb.com/bfs/archive/1bbe3e49eb1238078ed9661976a895930e59ac79.jpg) | [《穷鬼的上下两千年》第一集：老夫，秦国白起](https://www.bilibili.com/video/BV1mSZkYQEGf)              | 吃顾楠的豆饭      | 135.3万  | 1,568 | 2025-03-30 |
-|    4 | ![缩略图](http://i2.hdslb.com/bfs/archive/e326721140399d27daa32f726ba0fa94a1fa16c6.jpg) | [“把怪兽叫来，我让你把怪兽叫来！”](https://www.bilibili.com/video/BV1q2ZtYtExy)                  | 思瑞弟         | 414.0万  | 2,285 | 2025-04-01 |
+|    3 | ![缩略图](http://i0.hdslb.com/bfs/archive/1bbe3e49eb1238078ed9661976a895930e59ac79.jpg) | [《穷鬼的上下两千年》第一集：老夫，秦国白起](https://www.bilibili.com/video/BV1mSZkYQEGf)              | 吃顾楠的豆饭      | 135.4万  | 1,568 | 2025-03-30 |
+|    4 | ![缩略图](http://i2.hdslb.com/bfs/archive/e326721140399d27daa32f726ba0fa94a1fa16c6.jpg) | [“把怪兽叫来，我让你把怪兽叫来！”](https://www.bilibili.com/video/BV1q2ZtYtExy)                  | 思瑞弟         | 414.1万  | 2,285 | 2025-04-01 |
 |    5 | ![缩略图](http://i2.hdslb.com/bfs/archive/1cbd7b4fb3b048241abed4b1bf9cdc369ef2e537.jpg) | [以前光顾着看陀螺了！一个角色为啥比动画还火？](https://www.bilibili.com/video/BV1dEfKYcENK)             | The梁某人      | 326.6万  | 6,307 | 2025-04-02 |
 |    6 | ![缩略图](http://i1.hdslb.com/bfs/archive/bd075d84fe612fe8f274645e102468c278f8c3b9.jpg) | [林宇同居16集 林宇要打苏清雪打屁屁了](https://www.bilibili.com/video/BV1YTZvYMECW)                | 桃语漫剧        | 387.6万  | 529   | 2025-03-30 |
 |    7 | ![缩略图](http://i2.hdslb.com/bfs/archive/39d8e766723a603bc00c78bd4e82d5420743ff01.jpg) | [【Mujica/完结纪念Mad】心灵感应 :-sakiko](https://www.bilibili.com/video/BV1U7ZxYzEkC)      | 法國香菜        | 79.5万   | 351   | 2025-04-01 |
@@ -89,7 +89,7 @@
 
 |   排名 | 缩略图                                                                                  | 标题                                                                                                                           | UP主          | 播放量    | 弹幕数   | 发布时间       |
 |-----:|:-------------------------------------------------------------------------------------|:-----------------------------------------------------------------------------------------------------------------------------|:-------------|:-------|:------|:-----------|
-|    1 | ![缩略图](http://i2.hdslb.com/bfs/archive/d4d7ae8a805b181957a80142678f74a836645956.jpg) | [2025全球最全电脑故障解决指南](https://www.bilibili.com/video/BV17WZ4YsEiX)                                                              | 喵喵折-好物清单     | 229.5万 | 3,682 | 2025-04-01 |
+|    1 | ![缩略图](http://i2.hdslb.com/bfs/archive/d4d7ae8a805b181957a80142678f74a836645956.jpg) | [2025全球最全电脑故障解决指南](https://www.bilibili.com/video/BV17WZ4YsEiX)                                                              | 喵喵折-好物清单     | 229.6万 | 3,682 | 2025-04-01 |
 |    2 | ![缩略图](http://i0.hdslb.com/bfs/archive/d8e45282430f6cf2d1ffa142189d9505a158bd7b.jpg) | [蒙德：高清重置](https://www.bilibili.com/video/BV1sGZbY6EoW)                                                                       | ferrari044   | 249.4万 | 2,032 | 2025-04-01 |
 |    3 | ![缩略图](http://i1.hdslb.com/bfs/archive/e3ca4a4c41d7b055690e6c1de6ab99a2e128b1d0.jpg) | [再见，Switch……](https://www.bilibili.com/video/BV11eZ8YLEZ6)                                                                   | 贪玩歌姬小宁子      | 118.6万 | 4,584 | 2025-04-01 |
 |    4 | ![缩略图](http://i1.hdslb.com/bfs/archive/87d5b12bc9c0e29133beb7e0ab1e924dc4f08c4a.jpg) | [我国首个脑机接口指导价发布，震惊世界科技和医学两界](https://www.bilibili.com/video/BV11PZsY8EtB)                                                     | 科技日常         | 147.6万 | 3.9万  | 2025-03-31 |
@@ -119,11 +119,11 @@
 |    1 | ![缩略图](http://i2.hdslb.com/bfs/archive/f7fed1cdef74c5f2b6e1a87fc8c67f8ed37b201a.jpg) | [冰块为什么能清理煎锅？ #科普 #解压 #涨知识 #物理](https://www.bilibili.com/video/BV1wGdWYEE48)            | 好奇万花筒          | 1251.0万 | 965   | 2025-04-08 |
 |    2 | ![缩略图](http://i2.hdslb.com/bfs/archive/90fc28e0a7025e2cedce6ebd57aed0611f3346e6.jpg) | [主公不以臣卑鄙，猥自枉屈，三顾臣于球房之中](https://www.bilibili.com/video/BV1EZdcYEEcN)                   | 姚望台球           | 1135.4万 | 3.9万  | 2025-04-06 |
 |    3 | ![缩略图](http://i0.hdslb.com/bfs/archive/400daca1aa25cebe121ca5e8a820c83a924d305c.jpg) | [每天一遍，天天开心](https://www.bilibili.com/video/BV1dFdpYqEcq)                               | 小小潮爱生活         | 325.7万  | 1.1万  | 2025-04-08 |
-|    4 | ![缩略图](http://i0.hdslb.com/bfs/archive/78dbac4a5e4cdbf182329dcec7d32fa47d561e63.jpg) | [“残影是相机的极限，而不是我的极限”](https://www.bilibili.com/video/BV1dzRqYVEwg)                      | 神秘の东方PB玩家      | 1123.3万 | 9.4万  | 2025-04-06 |
+|    4 | ![缩略图](http://i0.hdslb.com/bfs/archive/78dbac4a5e4cdbf182329dcec7d32fa47d561e63.jpg) | [“残影是相机的极限，而不是我的极限”](https://www.bilibili.com/video/BV1dzRqYVEwg)                      | 神秘の东方PB玩家      | 1123.4万 | 9.4万  | 2025-04-06 |
 |    5 | ![缩略图](http://i2.hdslb.com/bfs/archive/147954cb19eae829cca4e45076539555d31ad893.jpg) | [Rust正版玩法授权 ｜ 《失控进化》首曝PV发布](https://www.bilibili.com/video/BV1eZR1YAEHh)               | 失控进化           | 534.4万  | 1,288 | 2025-04-08 |
 |    6 | ![缩略图](http://i2.hdslb.com/bfs/archive/356dc158b16c51f42d36846c043b626ef33e0a24.jpg) | [《星痕共鸣》「共鸣测试」PV丨羁绊有爱，共鸣无限](https://www.bilibili.com/video/BV1ZVfKYeEQD)                | 星痕共鸣           | 324.4万  | 1,225 | 2025-04-08 |
 |    7 | ![缩略图](http://i0.hdslb.com/bfs/archive/4ac9007c3d871984eedcd4d87f667046456f9124.jpg) | [【mc】在另一个宇宙里，我们还是在一起的吗？](https://www.bilibili.com/video/BV1rDRBYRE39)                  | 瓜西西吃西米         | 154.7万  | 4,445 | 2025-04-06 |
-|    8 | ![缩略图](http://i0.hdslb.com/bfs/archive/9fa21dfb19384f1a39b11590c8b09e698b69ecf2.jpg) | [通关鸣潮2.2后，卡提希娅成为了我的执念……【不乐得鸣潮细节盘点】](https://www.bilibili.com/video/BV1v9dLY7EER)       | 不乐得            | 96.5万   | 6,683 | 2025-04-07 |
+|    8 | ![缩略图](http://i0.hdslb.com/bfs/archive/9fa21dfb19384f1a39b11590c8b09e698b69ecf2.jpg) | [通关鸣潮2.2后，卡提希娅成为了我的执念……【不乐得鸣潮细节盘点】](https://www.bilibili.com/video/BV1v9dLY7EER)       | 不乐得            | 96.5万   | 6,684 | 2025-04-07 |
 |    9 | ![缩略图](http://i1.hdslb.com/bfs/archive/3114218da4b9a1b77b3e559f5832181bc42b8029.jpg) | [无人扶我大兵号，我至踏雪向航天！拯救~大兵~成功！](https://www.bilibili.com/video/BV1bhR1YQEY8)               | 杨齐家_           | 531.7万  | 2,056 | 2025-04-07 |
 |   10 | ![缩略图](http://i0.hdslb.com/bfs/archive/660682aa4ba0aea45f6fcdcc315e8fda64352506.jpg) | [♥⚡耗时270000秒只为让她摇起来⚡](https://www.bilibili.com/video/BV1SKRdYUE2b)                     | 枭樾特犟           | 433.5万  | 1,397 | 2025-04-05 |
 |   11 | ![缩略图](http://i2.hdslb.com/bfs/archive/9bbbbc93e8342c8194e66625df71a6f5e4784472.jpg) | [白龙幻想1-6纯享版！没看过的有福了](https://www.bilibili.com/video/BV1hmRvYFEzS)                      | 小泷动漫           | 814.5万  | 369   | 2025-04-06 |
